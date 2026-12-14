@@ -1,0 +1,3 @@
+﻿"Level","Actual_NoBelong_2005","Pred_NoBelong_2005","MAE_NoBelong_pp","Actual_RarePrac_2005","Pred_RarePrac_2005","MAE_RarePrac_pp"
+"Aggregate Finland (1981+1996 -> 2005)",13.8,12,1.86,62,68.3,6.23
+"Cohort-level mean error (1996 -> 2005)",NA,NA,3.5,NA,NA,8.87
